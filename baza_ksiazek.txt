@@ -1,0 +1,24 @@
+Nad Niemnem	Eliza Orzeszkowa	Greg	3
+Pan Tadeusz	Adam Mickiewicz	Zielona Sowa	4
+Chłopi	Władysław Reymont	PIW	5
+Dziady	Adam Mickiewicz	Znak	6
+Potop	Henryk Sienkiewicz	Albatros	7
+Ogniem i mieczem	Henryk Sienkiewicz	Albatros	8
+Zemsta	Aleksander Fredro	Greg	9
+Wesele	Stanisław Wyspiański	PIW	11
+Kordian	Juliusz Słowacki	Czytelnik	13
+W pustyni i w puszczy	Henryk Sienkiewicz	Albatros	14
+Balladyna	Juliusz Słowacki	PIW	15
+Ostatnie życzenie	Andrzej Sapkowski	superNOWA	16
+Miecz przeznaczenia	Andrzej Sapkowski	superNOWA	17
+Krew elfów	Andrzej Sapkowski	superNOWA	18
+Czas pogardy	Andrzej Sapkowski	superNOWA	19
+Chrzest ognia	Andrzej Sapkowski	superNOWA	20
+Wieża Jaskółki	Andrzej Sapkowski	superNOWA	21
+Pani Jeziora	Andrzej Sapkowski	superNOWA	22
+Sezon burz	Andrzej Sapkowski	superNOWA	23
+Atomowe Nawyki	James Clear	Galaktyka	40
+Szósta klepka	Małgorzata Musierowicz	Akapit Press	25
+Rozdroże kruków	Andrzej Sapkowski	superNOWA	27
+Lalka	Bolesław Prus	PIW	2
+a	a	a	1
